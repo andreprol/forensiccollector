@@ -1,0 +1,67 @@
+╔══════════════════════════════════════════════════════════════╗
+║           GUIA RÁPIDO — Forensic Collector v1.0              ║
+╚══════════════════════════════════════════════════════════════╝
+
+  ATENÇÃO: Os arquivos estão no ambiente remoto do Abacus AI.
+  Você precisa BAIXAR o ZIP primeiro!
+
+──────────────────────────────────────────────────────────────
+  PASSO 1: BAIXAR E EXTRAIR
+──────────────────────────────────────────────────────────────
+
+  • Baixe o arquivo ForensicCollector_v1.0.zip
+  • Clique com botão direito → "Extrair tudo..."
+  • Extraia para: C:\ForensicCollector\
+
+──────────────────────────────────────────────────────────────
+  PASSO 2: INSTALAR PYTHON (se não tiver)
+──────────────────────────────────────────────────────────────
+
+  • Acesse: https://www.python.org/downloads/
+  • Baixe e instale o Python
+  • IMPORTANTE: Marque "Add Python to PATH" na instalação!
+
+──────────────────────────────────────────────────────────────
+  PASSO 3: INSTALAR DEPENDÊNCIAS
+──────────────────────────────────────────────────────────────
+
+  Abra o Prompt de Comando (cmd) e digite:
+
+    cd C:\ForensicCollector
+    pip install -r requirements.txt
+
+──────────────────────────────────────────────────────────────
+  PASSO 4: GERAR O EXECUTÁVEL
+──────────────────────────────────────────────────────────────
+
+  No mesmo Prompt de Comando, digite:
+
+    build.bat
+
+  Aguarde 2 a 10 minutos.
+  O executável será criado em: dist\ForensicCollector.exe
+
+──────────────────────────────────────────────────────────────
+  PASSO 5: USAR A APLICAÇÃO
+──────────────────────────────────────────────────────────────
+
+  Dê duplo clique em: dist\ForensicCollector.exe
+
+  Ou, via Python: python main.py
+
+══════════════════════════════════════════════════════════════
+  PROBLEMAS COMUNS:
+══════════════════════════════════════════════════════════════
+
+  → "python não reconhecido" = Reinstale Python com
+    "Add Python to PATH" marcado.
+
+  → "pip não reconhecido" = Use: python -m pip install -r
+    requirements.txt
+
+  → Antivírus bloqueia .exe = Adicione exceção para a
+    pasta dist\
+
+══════════════════════════════════════════════════════════════
+  Para instruções detalhadas, leia: INSTRUCOES_INSTALACAO.md
+══════════════════════════════════════════════════════════════
