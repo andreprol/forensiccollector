@@ -1,0 +1,55 @@
+========================================
+  FORENSIC COLLECTOR - LISTA DE ARQUIVOS
+  Verificacao de Integridade do ZIP
+========================================
+
+Os seguintes arquivos DEVEM estar presentes
+apos extrair o ForensicCollector_v1.0.zip:
+
+========================================
+  ARQUIVOS PRINCIPAIS
+========================================
+
+  [x] main.py                  - Aplicacao principal (GUI)
+  [x] requirements.txt          - Lista de dependencias Python
+  [x] build.bat                 - Script de build (Windows)
+  [x] build.sh                  - Script de build (Linux/macOS)
+  [x] README.md                 - Documentacao do projeto
+  [x] INSTRUCOES_INSTALACAO.md  - Guia detalhado de instalacao
+  [x] INSTRUCOES_INSTALACAO.pdf - Guia de instalacao em PDF
+  [x] GUIA_RAPIDO.txt           - Guia rapido de referencia
+  [x] COMANDOS_MANUAIS.txt      - Comandos para build manual
+  [x] VERIFICACAO.txt           - Este arquivo
+
+========================================
+  PASTA: modules/
+========================================
+
+  [x] modules/__init__.py           - Inicializador do pacote
+  [x] modules/triage.py             - Sistema de triagem
+  [x] modules/hasher.py             - Calculo de hashes SHA-256
+  [x] modules/metadata_extractor.py - Extracao de metadados
+  [x] modules/evidence_collector.py - Coleta de evidencias
+  [x] modules/report_generator.py   - Geracao de relatorios PDF
+  [x] modules/bitlocker.py          - Criptografia BitLocker
+
+========================================
+  PASTA: assets/
+========================================
+
+  [x] assets/.gitkeep               - Placeholder
+
+========================================
+  PASTA: tests/
+========================================
+
+  [x] tests/                        - Pasta de testes
+
+========================================
+  TOTAL: 18 arquivos + 3 pastas
+========================================
+
+Se algum arquivo estiver faltando, faca o
+download novamente do ZIP original.
+
+========================================
